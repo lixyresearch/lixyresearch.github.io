@@ -22,7 +22,7 @@ I am currently an  Associate Professor with the Visual Information Processing an
  - *2026.02.21*: &nbsp;🎉🎉🎉 Our paper <i><strong>GA-VLN: Geometry-Aware BEV Representation for Efficient Vision-Language Navigation</strong></i> has been accepted by <strong><font color="Blue">CVPR 2026</font></strong>!
 
 ## 📚 Journal
-- [Specify Your Intent: Motion Type Guided Policy for Vision-and-Language Manipulation](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6046), Zicong Wang, **Xiangyang Li**, Yeqi Liu, Yaowei Wang, Shuqiang Jiang. IEEE Transactions on Multimedia (TMM), 2026.
+- [Specify Your Intent: Motion Type Guided Policy for Vision-and-Language Manipulation](https://ieeexplore.ieee.org/document/11868631), Zicong Wang, **Xiangyang Li**, Yeqi Liu, Yaowei Wang, Shuqiang Jiang. IEEE Transactions on Multimedia (TMM), 2026.
   
 - [Continual Novel Class Discovery under Domain Shift with Entropy-based Selection and Representation Evolution](https://link.springer.com/article/10.1007/s00530-026-02313-x), Feifei Shi, **Xiangyang Li**, Shuqiang Jiang, Yong Rui.  Multimedia Systems, 2026.
   
